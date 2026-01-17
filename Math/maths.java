@@ -7,7 +7,7 @@ public class maths {
     public static void main(String[] args) {
         int num=31;
         System.out.println(countDigits(num));
-        System.out.println(reverseNum(num));
+        System.out.println(reverseNum(1534236469));
         System.out.println(palindrome(num));
         System.out.println(Armstrong(num));
         divisors(num);
@@ -24,15 +24,16 @@ public class maths {
         }
         return count;
     }
-    public static int reverseNum(int num){   //O(log n)
-        int rev=0;
-        int rem;
+    public static long reverseNum(int num){   //O(log n)
+        long rev=0;
+        int rem=0;
+
         while (num>0) {
             rem=num%10;
-            rev= rev*10+ rem;
+            rev= rev*10+  Math.abs(rem);
             num=num/10;
         }
-        return rev;
+        return rem>0?rev: rev*-1;
     }
 
     public static boolean palindrome(int num){ //O(log n)
@@ -44,6 +45,7 @@ public class maths {
             rev= rev*10+ rem;
             num=num/10;
         }
+        System.out.println(Math.abs(-9));
         return rev==temp;
     }
 

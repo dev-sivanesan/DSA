@@ -2,6 +2,20 @@
 public class pattern1 {
     public static void main(String[] args) {
         int n=5;
+        
+// Dynamic Programming
+// Greedy Algorithms
+// Backtracking
+// Tree
+// Graph
+// Mapping Concepts
+// Array manipulation
+// String manipulation
+// Stack
+// Queue
+// Bit Mapping and Hashing
+// Recursion and Heap
+// Divide and Conquer
         // pat1(n);
         // pat2(n);
         // pat3(n);
